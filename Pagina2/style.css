@@ -1,20 +1,20 @@
-/* ===== Cores do protótipo (tons de cinza) ===== */
+/* ===== Cores do protótipo ===== */
 :root {
-  --cinza-barra: #8c8c8c;   /* barra superior e cabeçalho */
-  --cinza-botao: #666666;   /* botões */
+  --verde-barra: #e9f0e9;   /* barra superior e cabeçalho */
+  --rosa-botao: #c91e6b;   /* botões */
   --cinza-borda: #d0d0d8;   /* borda dos cartões */
   --texto: #2b2b2b;         /* cor do texto */
 }
 
-/* Fundo branco e texto escuro em toda a página */
+/* Fundo rosa e texto escuro em toda a página */
 body {
-  background-color: #ffffff;
+  background-color: #f7e9ef;
   color: var(--texto);
 }
 
 /* ===== Barra superior ===== */
 .barra-topo {
-  background-color: var(--cinza-barra);
+  background-color: var(--verde-barra);
   border-top: 2px solid var(--texto);
   border-bottom: 2px solid var(--texto);
 }
@@ -44,9 +44,9 @@ body {
   overflow: hidden;         /* mantém o conteúdo dentro das bordas */
 }
 
-/* Cabeçalho cinza de "Doações necessárias" */
-.cabecalho-cinza {
-  background-color: var(--cinza-barra);
+/* Cabeçalho verde de "Doações necessárias" */
+.cabecalho-verde {
+  background-color: var(--verde-barra);
   color: var(--texto);
   border-bottom: 2px solid var(--texto);
 }
@@ -79,122 +79,22 @@ body {
 
 /* Cor do checkbox quando marcado */
 .item-doacao:checked {
-  background-color: var(--cinza-botao);
-  border-color: var(--cinza-botao);
+  background-color: var(--rosa-botao);
+  border-color: var(--texto);
 }
 
 .form-check-label {
   cursor: pointer;
 }
 
-.botao-cinza {
-  background-color: var(--cinza-botao);
-  color: #ffffff;
-  border: 1px solid var(--texto);
-}
-
-.botao-cinza:hover {
-  background-color: var(--texto);
-  color: #ffffff;
-}
-
-/* ===== Tela de finalização da doação ===== */
-
-/* Cartão com fundo cinza bem claro */
-.caixa-clara {
-  background-color: #f8f8fa;
-  border: none;
-  border-radius: 6px;
-}
-
-/* Linha fina que separa os títulos do conteúdo */
-.divisor {
-  border-bottom: 1px solid #e0e0e4;
-}
-
-/* Ícone de lápis (editar) */
-.icone-editar {
-  font-size: 1.3rem;
-  color: var(--texto);
-}
-
-/* Botões compridos, centralizados */
-.botao-largo {
-  width: 100%;
-  max-width: 680px;
-}
-
-/* Link do caminho de navegação (sem sublinhado, mesma cor do texto) */
-.link-escuro {
-  color: var(--texto);
-  text-decoration: none;
-}
-
-.link-escuro:hover {
-  text-decoration: underline;
-}
-
-/* ===== Tela de finalização da doação ===== */
-
-/* Cartões com fundo cinza bem clarinho */
-.caixa-clara {
-  background-color: #f8f8fa;
-  border: none;
-  border-radius: 6px;
-}
-
-/* Título de cada seção com linha embaixo */
-.titulo-secao {
-  display: flex;
-  justify-content: space-between;  /* título à esquerda, lápis à direita */
-  align-items: center;
-  border-bottom: 1px solid #e3e3e8;
-  padding-bottom: 12px;
-  margin-bottom: 16px;
-  color: #4a5060;
-  font-size: 1.15rem;
-}
-
-/* Ícone de lápis (editar) */
-.icone-editar {
-  color: var(--texto);
-  font-size: 1.3rem;
-}
-
-/* Rótulo em negrito (Rua, Número, Item 1...) */
-.rotulo {
-  font-weight: 700;
-  color: var(--texto);
-}
-
-/* Botão grande "Confirmar Doação" */
-.botao-confirmar {
-  background-color: #999999;
+.botao-rosa {
+  background-color: var(--rosa-botao);
   color: #ffffff;
   border: 2px solid var(--texto);
-  width: 100%;
-  max-width: 680px;
-  padding: 12px;
-  font-size: 1.15rem;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.349);
 }
 
-.botao-confirmar:hover {
-  background-color: var(--cinza-botao);
+.botao-rosa:hover {
+  background-color: #8d154b;
   color: #ffffff;
-}
-
-/* Botão "Voltar": fundo branco e borda cinza */
-.botao-voltar {
-  background-color: #ffffff;
-  color: var(--texto);
-  border: 2px solid var(--cinza-barra);
-  width: 100%;
-  max-width: 680px;
-  padding: 10px;
-}
-
-.botao-voltar:hover {
-  background-color: #f2f2f2;
-  color: var(--texto);
-  border-color: var(--cinza-barra);
 }
