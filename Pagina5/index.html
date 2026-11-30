@@ -1,12 +1,94 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina2</title>
+    <title>Donation Bridge - Chat</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+    <header class="cabecalho">
+        <h1>Donation Bridge</h1>
+    </header>
+
+    <main class="container-chat">
+        <aside class="lista-conversas">
+            <h2>Conversas</h2>
+
+            <input
+              type="text"
+              id="campo-pesquisa"
+              aria-label="Pesquisar conversa"
+              placeholder="Pesquisar conversa"
+            >
+
+            <button type="button" class="contato" data-contato="ong">
+
+                <span class="avatar">O</span>
+            
+                <span class="info-contato">
+                    <span class="linha-contato">
+                        <strong class="nome-contato">ONG Esperança</strong>
+                        <span class="horario-contato"></span>
+                    </span>
+                    <small class="ultima-mensagem"></small>
+                </span>
+            
+            </button>
+            
+            <button type="button" class="contato" data-contato="maria">
+            
+                <span class="avatar">M</span>
+            
+                <span class="info-contato">
+                    <span class="linha-contato">
+                        <strong class="nome-contato">Maria</strong>
+                        <span class="horario-contato"></span>
+                    </span>
+                    <small class="ultima-mensagem"></small>
+                </span>
+            
+            </button>
+            <p id="sem-resultados" hidden>Nenhuma conversa encontrada.</p>
+        </aside>
+
+        <section class="area-chat">
+            <div class="topo-chat">
+                <button type="button" id="voltar-lista" aria-label="Voltar para conversas">← Voltar</button>
+                <div>
+                    <h2>ONG Esperança</h2>
+                    <p>Organização</p>
+                </div>
+            </div>
+
+            <div class="mensagens" role="log" aria-label="Mensagens da conversa" aria-live="polite"></div>
+            <p id="aviso-armazenamento" role="status" hidden></p>
+            <div id="previa-anexo" hidden>
+                <span id="nome-anexo"></span>
+                <button type="button" id="remover-anexo" aria-label="Remover anexo">✕</button>
+            </div>
+
+            <div class="area-envio">
+                <input type="file" id="campo-anexo" accept=".png,.jpg,.jpeg,.gif,.webp,.pdf,.txt,.docx,.xlsx" hidden>
+                <button type="button" id="botao-anexo" title="Anexar arquivo (até 1 MB)" aria-label="Anexar arquivo">📎</button>
+                <input
+                    type="text"
+                    id="campo-mensagem"
+                    aria-label="Digite uma mensagem"
+                    placeholder="Digite uma mensagem"
+                >
+
+                <button type="button" id="botao-enviar">
+                    Enviar
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
