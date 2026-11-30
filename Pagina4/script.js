@@ -101,7 +101,8 @@ formBusca.addEventListener("submit", function (evento) {
 });
 
 botaoDoar.addEventListener("click", function () {
-    const campanhaSelecionada = campanhas[indiceAtual].titulo;
-    alert("Você selecionou: " + campanhaSelecionada + ". Redirecionando para a tela de doação!");
-    
+    const campanhaSelecionada = campanhas[indiceAtual];
+    localStorage.setItem("campanhaSelecionada", JSON.stringify(campanhaSelecionada));
+    window.location.href = "../Pagina3/index.html";
 });
+
