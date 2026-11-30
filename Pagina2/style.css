@@ -1,20 +1,100 @@
-.card {
-    margin: 20px;
-    width: 70%;
-    display: flex;
-    text-align: center;
-    justify-self: center;
+/* ===== Cores do protótipo ===== */
+:root {
+  --verde-barra: #e9f0e9;   /* barra superior e cabeçalho */
+  --rosa-botao: #c91e6b;   /* botões */
+  --cinza-borda: #d0d0d8;   /* borda dos cartões */
+  --texto: #2b2b2b;         /* cor do texto */
 }
 
-.card .card-body .card-img {
-    max-height: 200px;
-    max-width: 200px;
-    align-self: center;
+/* Fundo rosa e texto escuro em toda a página */
+body {
+  background-color: #f7e9ef;
+  color: var(--texto);
 }
 
-.Box {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    flex-wrap: wrap;
+/* ===== Barra superior ===== */
+.barra-topo {
+  background-color: var(--verde-barra);
+  border-top: 2px solid var(--texto);
+  border-bottom: 2px solid var(--texto);
+}
+
+.texto-escuro {
+  color: var(--texto);
+}
+
+/* Campo de busca arredondado e comprido */
+.campo-busca {
+  flex: 1;                  /* ocupa o espaço disponível */
+  max-width: 700px;
+  border: 2px solid var(--texto);
+  border-radius: 20px;
+  height: 32px;
+}
+
+.icone-usuario {
+  font-size: 2rem;
+  color: var(--texto);
+}
+
+/* ===== Cartões ===== */
+.caixa {
+  border: 1px solid var(--cinza-borda);
+  border-radius: 6px;
+  overflow: hidden;         /* mantém o conteúdo dentro das bordas */
+}
+
+/* Cabeçalho verde de "Doações necessárias" */
+.cabecalho-verde {
+  background-color: var(--verde-barra);
+  color: var(--texto);
+  border-bottom: 2px solid var(--texto);
+}
+
+/* ===== Imagens (placeholders com X) =====
+   Duas linhas diagonais desenhadas só com CSS */
+.imagem-placeholder {
+  border: 2px solid var(--texto);
+  background:
+    linear-gradient(to top right, transparent calc(50% - 1px), var(--texto) 50%, transparent calc(50% + 1px)),
+    linear-gradient(to bottom right, transparent calc(50% - 1px), var(--texto) 50%, transparent calc(50% + 1px));
+}
+
+.foto-perfil {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;           /* não deixa a foto encolher */
+}
+
+.foto-doacao {
+  width: 100%;
+  height: 240px;
+}
+
+/* ===== Checkboxes e botões ===== */
+.item-doacao {
+  border-color: var(--texto);
+  cursor: pointer;
+}
+
+/* Cor do checkbox quando marcado */
+.item-doacao:checked {
+  background-color: var(--rosa-botao);
+  border-color: var(--texto);
+}
+
+.form-check-label {
+  cursor: pointer;
+}
+
+.botao-rosa {
+  background-color: var(--rosa-botao);
+  color: #ffffff;
+  border: 2px solid var(--texto);
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.349);
+}
+
+.botao-rosa:hover {
+  background-color: #8d154b;
+  color: #ffffff;
 }
