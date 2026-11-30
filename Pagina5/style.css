@@ -1,0 +1,399 @@
+/* Cria variaveis de cores, caso precise mudar a cor do site */
+:root {
+    --verde-barra: #e9f0e9;
+    --rosa-botao: #c91e6b;
+    --fundo: #f7e9ef;
+    --cinza-borda: #d0d0d8;
+    --texto: #2b2b2b;
+}
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+
+    height: 100vh;
+    height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+/* Cabeçalho do site */
+.cabecalho {
+    background-color: var(--verde-barra);
+    color: var(--texto);
+    padding: 20px;
+    border-bottom: 2px solid var(--texto);
+}
+
+/* ESTRUTURA PRINCIPAL */
+
+.container-chat {
+    display: flex;
+
+    flex: 1;
+
+    min-height: 0;
+}
+
+/* Lista de conversas */
+.lista-conversas {
+    width: 30%;
+    background-color: white;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.lista-conversas input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.contato {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f1f5f9;
+    text-align: left;
+    cursor: pointer;
+}
+
+/* Área da conversa */
+.area-chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.topo-chat {
+    background-color: white;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FUNDO DA CONVERSA */
+
+.mensagens {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 8px;
+    overflow-y: auto;
+    background-color: #f7e9ef;
+}
+
+/* ESTILO GERAL DOS BALÕES */
+
+.mensagem {
+    position: relative;
+    width: fit-content;
+    max-width: 70%;
+    padding: 9px 12px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+/* TEXTO DAS MENSAGENS */
+
+.mensagem p {
+    margin: 0;
+}
+
+/* MENSAGENS ENVIADAS */
+
+.mensagem.enviada {
+    align-self: flex-end;
+
+    background-color: var(--verde-barra);
+
+    border-top-right-radius: 0;
+
+    margin-right: 12px;
+}
+
+/* PONTINHA DAS MENSAGENS ENVIADAS */
+
+.mensagem.enviada::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    right: -8px;
+
+    width: 9px;
+    height: 13px;
+
+    background-color: var(--verde-barra);
+
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+/* MENSAGENS RECEBIDAS */
+
+.mensagem.recebida {
+    align-self: flex-start;
+
+    background-color: #ffffff;
+
+    border-top-left-radius: 0;
+
+    margin-left: 12px;
+}
+
+/* PONTINHA DAS MENSAGENS RECEBIDAS */
+
+.mensagem.recebida::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -8px;
+
+    width: 9px;
+    height: 13px;
+
+    background-color: #ffffff;
+
+    clip-path: polygon(100% 0, 100% 100%, 0 0);
+}
+
+/* Campo de digitação */
+.area-envio {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background-color: white;
+}
+
+.area-envio input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.area-envio button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #c91e6b;
+    color: white;
+    cursor: pointer;
+}
+
+/* Destacar o contato selecionado */
+
+.contato.ativo {
+    background-color: var(--verde-barra);
+    color: #c91e6b;
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse */
+
+.contato:hover {
+    background-color: #e2e8f0;
+}
+/* AJUSTE DO CABEÇALHO */
+
+.cabecalho {
+    flex-shrink: 0;
+}
+
+.cabecalho h1 {
+    margin: 0;
+}
+
+/* AJUSTES DA ÁREA DE CONVERSA */
+
+.area-chat {
+    min-height: 0;
+}
+
+.mensagens {
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.area-envio {
+    flex-shrink: 0;
+}
+
+.lista-conversas {
+    overflow-y: auto;
+}
+/* PERSONALIZAÇÃO DOS CONTATOS */
+
+.contato {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--rosa-botao);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.info-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-contato small {
+    color: #777777;
+    font-size: 12px;
+    font-weight: normal;
+}
+/* PRÉVIA DA ÚLTIMA MENSAGEM */
+
+.info-contato {
+    flex: 1;
+    min-width: 0;
+}
+
+.ultima-mensagem {
+    display: block;
+    color: #777777;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+/* HORÁRIO DOS CONTATOS */
+
+.linha-contato {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.horario-contato {
+    font-size: 11px;
+    color: #777777;
+    font-weight: normal;
+    flex-shrink: 0;
+}
+
+/* HORÁRIO DAS MENSAGENS */
+
+.horario-mensagem {
+    font-size: 11px;
+    color: #777777;
+}
+
+/* INDICADOR DE VISUALIZAÇÃO */
+
+.visto {
+    color: #2196f3;
+    font-size: 13px;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+/* Alinhamento da lista de contatos */
+.info-contato {
+    overflow: hidden;
+}
+
+.linha-contato {
+    width: 100%;
+}
+
+.nome-contato {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ultima-mensagem {
+    width: 100%;
+}
+
+.contato.ativo:hover {
+    background-color: var(--verde-barra);
+}
+
+/* ACABAMENTO, ANEXOS E ACESSIBILIDADE */
+[hidden] { display: none !important; }
+button, input { font-family: inherit; font-size: 14px; }
+button:focus-visible, input:focus-visible, a:focus-visible {
+    outline: 2px solid var(--rosa-botao);
+    outline-offset: 2px;
+}
+button:disabled { opacity: .6; cursor: wait; }
+.lista-conversas { width: clamp(260px, 30%, 420px); flex-shrink: 0; }
+.topo-chat { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.topo-chat h2 { margin: 0 0 5px; font-size: 21px; }
+.topo-chat p { margin: 0; color: #555; font-size: 14px; }
+.lista-conversas h2 { margin-top: 0; }
+.rodape-mensagem { display: flex; align-items: center; justify-content: flex-end; gap: 4px; margin-top: 3px; }
+.visto { margin-left: 0; color: #1769a6; }
+.horario-mensagem, .horario-contato, .info-contato small { color: #595959; }
+.mensagem { flex-shrink: 0; }
+.mensagem p { white-space: pre-wrap; }
+.imagem-anexo { display: block; max-width: 100%; max-height: 220px; object-fit: contain; border-radius: 6px; margin: 4px 0; }
+.arquivo-anexo { display: block; color: #8d164a; font-weight: bold; overflow-wrap: anywhere; margin: 4px 0; }
+#botao-anexo { background: var(--fundo); color: var(--texto); padding: 8px 12px; font-size: 20px; }
+#previa-anexo { display: flex; justify-content: space-between; align-items: center; gap: 10px; background: white; padding: 10px 15px; border-top: 1px solid var(--cinza-borda); flex-shrink: 0; }
+#nome-anexo { overflow-wrap: anywhere; min-width: 0; font-size: 13px; }
+#remover-anexo { flex-shrink: 0; border: 0; background: var(--fundo); border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+#aviso-armazenamento { background: #fff3d4; color: #654500; margin: 0; padding: 8px 15px; font-size: 13px; flex-shrink: 0; }
+#sem-resultados { color: #595959; font-size: 14px; }
+#voltar-lista { display: none; background: var(--fundo); color: var(--texto); padding: 10px; border: 0; border-radius: 8px; cursor: pointer; }
+
+/* RESPONSIVIDADE: no celular, lista e conversa ocupam a tela alternadamente. */
+@media (max-width: 700px) {
+    .cabecalho { padding: 14px 16px; }
+    .cabecalho h1 { font-size: 23px; }
+    .lista-conversas { width: 100%; border-right: none; padding: 16px; }
+    .area-chat { display: none; width: 100%; }
+    .chat-aberto .lista-conversas { display: none; }
+    .chat-aberto .area-chat { display: flex; }
+    #voltar-lista { display: block; }
+    .topo-chat { padding: 12px; }
+    .topo-chat h2 { font-size: 18px; }
+    .mensagens { padding: 12px; }
+    .mensagem { max-width: 82%; }
+    .area-envio { gap: 6px; padding: 9px; }
+    .area-envio button { padding: 10px 12px; }
+    .area-envio input { font-size: 16px; padding: 10px 8px; }
+}
