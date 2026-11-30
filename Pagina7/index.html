@@ -1,12 +1,179 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagina2</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doação de alimentos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="biblioteca-icones" aria-hidden="true">
+    <symbol id="icone-pesquisa" viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icone-filtro" viewBox="0 0 24 24">
+      <path d="M2 3h20l-7.7 9v7l-4.6 2v-9z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icone-perfil" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="11" fill="currentColor"/>
+      <circle cx="12" cy="8.5" r="3.5" fill="white"/>
+      <path d="M5 19c.4-3.7 3.4-5.7 7-5.7s6.6 2 7 5.7a9.7 9.7 0 0 1-14 0" fill="white"/>
+    </symbol>
+    <symbol id="icone-mensagens" viewBox="0 0 24 24">
+      <path d="M10 2a9 9 0 0 0-8 13.1L.8 20l5-1.7a9 9 0 0 0 2.4.7 8 8 0 0 1-.1-1.2A8.7 8.7 0 0 1 19.5 9 9 9 0 0 0 10 2z" fill="currentColor"/>
+      <path d="M16.6 10.4a6.9 6.9 0 0 1 6 10.1l1 3-3.6-1a6.9 6.9 0 1 1-3.4-12.1z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icone-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10.5" fill="currentColor"/>
+      <circle cx="12" cy="7" r="1.3" fill="white"/>
+      <path d="M12 11v6" stroke="white" stroke-width="2.3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icone-coracao" viewBox="0 0 24 24">
+      <path d="M12 21S2 14.8 2 8.3A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 10 2.3C22 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icone-coracao-cheio" viewBox="0 0 24 24">
+      <path d="M12 21S2 14.8 2 8.3A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 10 2.3C22 14.8 12 21 12 21Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icone-chat" viewBox="0 0 24 24">
+      <path d="M12 2C6.1 2 1.5 6 1.5 11c0 2.3 1.1 4.5 3.1 6.2L2.8 22l5.8-2.5c1.1.3 2.3.5 3.4.5 5.9 0 10.5-4 10.5-9S17.9 2 12 2Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icone-menu" viewBox="0 0 24 24">
+      <path d="M3 5h18M3 12h18M3 19h18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icone-fechar" viewBox="0 0 24 24">
+      <path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icone-editar" viewBox="0 0 24 24">
+      <path d="m4 16-1 5 5-1L20 8l-4-4L4 16zM14 6l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icone-carteira" viewBox="0 0 24 24">
+      <rect x="2.5" y="5.5" width="19" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M3 10h18" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="icone-usuario" viewBox="0 0 24 24">
+      <circle cx="12" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M4 22v-3a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icone-calendario" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M7 2v6M17 2v6M3 11h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icone-ajuda" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <circle cx="12" cy="17" r="1.1" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <header class="navbar">
+    <nav class="nav-conteudo" aria-label="Menu principal">
+      <button class="botao-icone botao-filtro" id="abrir-filtro" type="button" aria-label="Filtrar resultados" title="Filtrar resultados">
+        <svg aria-hidden="true"><use href="#icone-filtro"/></svg>
+      </button>
+
+      
+      <div class="menu" id="menu" >
+        <div class="pesquisa">
+          <svg aria-hidden="true"><use href="#icone-pesquisa"/></svg>
+          <input type="search" id="pesquisa" placeholder="Procure por ONG ou receptores" aria-label="Procure por ONG ou receptores">
+        </div>
+        <button class="botao-icone botao-perfil" id="abrir-perfil" type="button" aria-label="Meu perfil" aria-haspopup="dialog" title="Meu perfil">
+          <svg aria-hidden="true"><use href="#icone-perfil"/></svg>
+          <span>Meu perfil</span>
+        </button>
+      </div>
+
+      <a class="botao-icone botao-mensagens" id="abrir-mensagens" href="../Pagina5/index.html" aria-label="Mensagens" title="Mensagens">
+        <svg aria-hidden="true"><use href="#icone-mensagens"/></svg>
+      </a>
+      <button class="botao-icone botao-menu" id="hamburguer" type="button" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <svg aria-hidden="true"><use href="#icone-menu"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
     
+    <a class="banner" href="../Pagina4/index.html" aria-label="Acessar campanhas de doação de alimentos" title="Ver campanhas">
+      <img src="imagens/caixa-alimentos.svg" alt="Caixa com alimentos para doação">
+      <h1>Doe alimentos<br>para famílias em vulnerabilidade</h1>
+      <img src="imagens/enlatados.svg" alt="Alimentos enlatados">
+    </a>
+
+    
+    <section class="lista" aria-label="ONGs e receptores">
+      <div class="cards" id="cards"></div>
+      <p class="sem-resultados" id="sem-resultados" hidden>Nenhuma ONG ou receptor encontrado.</p>
+    </section>
+  </main>
+
+  
+  <dialog id="janela" aria-labelledby="titulo-janela">
+    <div class="cabecalho-janela">
+      <h2 id="titulo-janela"></h2>
+      <button class="botao-icone" id="fechar-janela" type="button" aria-label="Fechar">
+        <svg aria-hidden="true"><use href="#icone-fechar"/></svg>
+      </button>
+    </div>
+    <div id="conteudo-janela"></div>
+  </dialog>
+
+  
+  <dialog id="janela-perfil" class="janela-perfil" aria-labelledby="titulo-perfil">
+    <div class="cabecalho-janela">
+      <h2 id="titulo-perfil">Editar perfil</h2>
+      <button id="fechar-perfil" class="botao-icone" type="button" aria-label="Fechar perfil">
+        <svg aria-hidden="true"><use href="#icone-fechar"/></svg>
+      </button>
+    </div>
+
+    <form id="form-perfil">
+      <div class="perfil-foto">
+        <img id="foto-perfil-preview" src="imagens/perfil-edicao.svg" alt="Foto do perfil">
+        <button id="editar-foto" type="button">Editar foto</button>
+        <input id="arquivo-foto" type="file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+        <p id="erro-foto" role="status" hidden></p>
+      </div>
+
+      <div class="perfil-opcoes">
+        <details>
+          <summary>Editar descrição <svg aria-hidden="true"><use href="#icone-editar"/></svg></summary>
+          <label for="descricao-perfil" class="perfil-label">Descrição do perfil</label>
+          <textarea id="descricao-perfil" maxlength="300" rows="3" placeholder="Escreva uma breve descrição sobre você."></textarea>
+        </details>
+
+        <details>
+          <summary>Carteira <svg aria-hidden="true"><use href="#icone-carteira"/></svg></summary>
+          <p class="perfil-texto">Nenhuma carteira cadastrada. A área de pagamentos ainda não está integrada.</p>
+        </details>
+
+        <details>
+          <summary>Alterar o tipo de usuário <svg aria-hidden="true"><use href="#icone-usuario"/></svg></summary>
+          <label for="tipo-usuario" class="perfil-label">Tipo de usuário</label>
+          <select id="tipo-usuario">
+            <option value="">Selecione uma opção</option>
+            <option value="Doador">Doador</option>
+            <option value="Receptor">Receptor</option>
+            <option value="ONG">ONG</option>
+          </select>
+        </details>
+
+        <a class="perfil-opcao" href="../Pagina6/index.html">
+          Histórico de doações <svg aria-hidden="true"><use href="#icone-calendario"/></svg>
+        </a>
+
+        <details>
+          <summary>Ajuda <svg aria-hidden="true"><use href="#icone-ajuda"/></svg></summary>
+          <p class="perfil-texto">Use a pesquisa para encontrar ONGs ou receptores, o coração para salvar favoritos e o chat para abrir suas conversas.</p>
+        </details>
+      </div>
+
+      <button class="botao-principal perfil-confirmar" id="confirmar-perfil" type="submit">Confirmar</button>
+    </form>
+  </dialog>
+
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
 </body>
 </html>
