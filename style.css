@@ -139,3 +139,69 @@ p {
 .carrossel .bolinhas span.ativa {
     background: #ca1f6c;
 }
+
+/* RESPONSIVIDADE PARA CELULAR */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 45px;
+        position: static;
+        transform: none;
+        margin-top: 40px;
+    }
+
+    p {
+        font-size: 18px;
+        position: static;
+        transform: none;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .botao-ajudar {
+        position: static;
+        transform: none;
+        display: block;
+        width: fit-content;
+        margin: 25px auto 15px;
+        padding: 10px 50px;
+    }
+
+    .cadastro, .login {
+        position: static;
+        transform: none;
+        display: block;
+        text-align: center;
+        margin: 10px;
+    }
+
+    .carrossel {
+        position: relative;
+        transform: none;
+        right: auto;
+        top: auto;
+        width: 90%;
+        height: 400px;
+        margin: 30px auto;
+    }
+
+}
+
+/* CELULARES MENORES */
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 35px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .carrossel {
+        height: 300px;
+    }
+
+}
